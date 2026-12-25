@@ -5,7 +5,7 @@ description = "Minimalist theme for Hugo."
 homepage = "https://github.com/dashdashzako/hugo-journal"
 tags = ["minimalist", "reading", "blog"]
 features = ["blog"]
-min_version = "0.57.0"
+min_version = "0.158.0"
 
 [author]
   name = "Damien Caselli"

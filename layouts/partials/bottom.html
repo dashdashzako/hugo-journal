@@ -2,7 +2,7 @@
       <footer class="site-footer">
         <span itemscope itemtype="http://schema.org/Person">
           <link itemprop="url" href="{{ .Site.BaseURL }}">
-          <span itemprop="name">{{- .Site.Author.name -}}</span>
+          <span itemprop="name">{{- site.Params.authorname -}}</span>
 
           {{ if isset .Site.Params "work" -}},
           <span itemprop="jobTitle">{{- .Site.Params.work.jobTitle -}}</span> at

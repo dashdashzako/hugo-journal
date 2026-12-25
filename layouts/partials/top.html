@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ .Site.LanguageCode }}">
+<html lang="{{ site.Language.Locale }}">
 
 <head>
   <meta charset="utf-8">
@@ -7,7 +7,7 @@
 
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="author" content="{{ .Site.Author.name }}">
+  <meta name="author" content="{{ site.Params.authorname }}">
   <meta property="og:url" content="{{ .Permalink }}">
 
   {{ if .IsHome -}}
@@ -25,7 +25,9 @@
   <link rel="stylesheet" href="{{ "css/fonts.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/highlight.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/journal.css" | relURL }}">
-  <link href="{{ "index.xml" | relURL }}" rel="alternate" type="application/rss+xml" title="{{ .Site.Title }}">
+  {{ with .OutputFormats.Get "RSS" -}}
+  <link href="{{ .RelPermalink }}" rel="alternate" type="application/rss+xml" title="{{ site.Title }}">
+  {{- end }}
 
 </head>
 
