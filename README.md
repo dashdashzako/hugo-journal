@@ -10,6 +10,8 @@ Demo is available [here](https://dashdashzako.github.io/hugo-journal-demo/).
 
 ## Installation
 
+Requires Hugo 0.158.0 or later.
+
 Please refer to the [Hugo documentation](http://gohugo.io/themes/installing/).
 
 ## Configuration
@@ -18,6 +20,7 @@ A few parameters should be adjusted in the site config:
 
 ```toml
 [params]
+  AuthorName = "Firstname Lastname"
   description = "Blog meta description."
   githubUsername = "your_gh_username"
   twitterUsername = "your_twitter_handle"
